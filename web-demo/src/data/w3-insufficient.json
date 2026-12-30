@@ -1,0 +1,1227 @@
+{
+  "kind": "recorded_investigation",
+  "configuration": {
+    "additional_passages": 0,
+    "context_bytes": 12000,
+    "context_records": 24,
+    "initial_passages": 8,
+    "max_calls": 1,
+    "max_operations": 8,
+    "max_seconds": 120.0,
+    "max_tokens": 12000,
+    "model": "qwen3:8b",
+    "output_tokens": 384,
+    "strategy": "initial_only"
+  },
+  "result": {
+    "adaptive_details": {
+      "budget_failure": null,
+      "follow_up_retrieval_failure": null,
+      "reader_candidate": {
+        "answer": null,
+        "candidate_status": "null_candidate",
+        "citation_aliases": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "citations": [
+          "configured_corpus:memo-010:document:snapshot:0",
+          "configured_corpus:memo-007:document:snapshot:0",
+          "configured_corpus:memo-001:document:snapshot:0"
+        ],
+        "citations_present": true,
+        "citations_valid_visible": true,
+        "error": null,
+        "execution_status": "successful_provider_response",
+        "latency_seconds": 12.017273125,
+        "model_id": "qwen3:8b",
+        "operationally_accepted": false,
+        "prompt_version": "ua006a-direct-answer-v1",
+        "raw_model_output": "{\"model\":\"qwen3:8b\",\"created_at\":\"2026-12-29T23:34:05.310201Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\":null,\\\"citations\\\":[\\\"E1\\\",\\\"E2\\\",\\\"E4\\\"]}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":12017273125,\"load_duration\":4336729250,\"prompt_eval_count\":716,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":6166132000,\"eval_count\":18,\"eval_duration\":1483698000}",
+        "request_elapsed_seconds": 12.023209334001876,
+        "response_finish_reason": "stop",
+        "schema_version": "ua006a-direct-answer-schema-v1",
+        "token_usage": {
+          "completion_tokens": 18,
+          "prompt_tokens": 716,
+          "provider_total_duration_ns": 12017273125,
+          "total_tokens": 734,
+          "usage_components_known": {
+            "completion": true,
+            "prompt": true
+          },
+          "usage_known": true
+        },
+        "trace": [
+          {
+            "accumulated_context_excluded_count": null,
+            "acquired_canonical_ids": [],
+            "acquired_unique_count": null,
+            "acquisition_round": null,
+            "actor": "reasoner",
+            "authorized_document_count": null,
+            "budget_tool_calls_limit": 0,
+            "budget_tool_calls_used": 0,
+            "calls": 0,
+            "canonical_evidence_ids": [
+              "configured_corpus:memo-010:document:snapshot:0",
+              "configured_corpus:memo-007:document:snapshot:0",
+              "configured_corpus:memo-004:document:snapshot:0",
+              "configured_corpus:memo-001:document:snapshot:0",
+              "configured_corpus:memo-009:document:snapshot:0",
+              "configured_corpus:memo-002:document:snapshot:0",
+              "configured_corpus:fiction-route-003:document:snapshot:0",
+              "configured_corpus:memo-005:document:snapshot:0"
+            ],
+            "claim_evidence_ids": [],
+            "claim_validation": [],
+            "context_bytes": null,
+            "context_excluded_count": null,
+            "context_retained_canonical_ids": [],
+            "context_retained_unique_count": null,
+            "context_truncated": null,
+            "decision": "unavailable",
+            "estimated_prompt_tokens": null,
+            "event": "answer_generation",
+            "evidence_count": 8,
+            "evidence_ids": [
+              "configured_corpus:memo-010:document:snapshot:0",
+              "configured_corpus:memo-007:document:snapshot:0",
+              "configured_corpus:memo-004:document:snapshot:0",
+              "configured_corpus:memo-001:document:snapshot:0",
+              "configured_corpus:memo-009:document:snapshot:0",
+              "configured_corpus:memo-002:document:snapshot:0",
+              "configured_corpus:fiction-route-003:document:snapshot:0",
+              "configured_corpus:memo-005:document:snapshot:0"
+            ],
+            "explanation": "",
+            "failure_code": null,
+            "input_tokens": 716,
+            "investigation_acquired_unique_count": null,
+            "investigation_model_visible_unique_count": null,
+            "investigation_retrieved_unique_count": null,
+            "investigation_summary": {},
+            "iteration": 1,
+            "model_visible_canonical_ids": [],
+            "model_visible_unique_count": null,
+            "newly_acquired_evidence_count": null,
+            "outcome_code": null,
+            "output_tokens": 18,
+            "passages": [],
+            "prompt_identities": [],
+            "prompt_version": "ua006a-direct-answer-v1",
+            "proposed_decision": null,
+            "provider_invoked": true,
+            "provider_response_received": true,
+            "provisional_candidate": null,
+            "purpose": "concise evidence-grounded answer candidate",
+            "query": null,
+            "query_term_count": null,
+            "raw_model_output": "{\"model\":\"qwen3:8b\",\"created_at\":\"2026-12-29T23:34:05.310201Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\":null,\\\"citations\\\":[\\\"E1\\\",\\\"E2\\\",\\\"E4\\\"]}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":12017273125,\"load_duration\":4336729250,\"prompt_eval_count\":716,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":6166132000,\"eval_count\":18,\"eval_duration\":1483698000}",
+            "reason_code": null,
+            "reasoning_alias_map": [],
+            "reasoning_latency_seconds": 12.017273125,
+            "reasoning_token_usage": null,
+            "reasoning_token_usage_known": null,
+            "requested_operations": 1,
+            "requested_output_tokens": null,
+            "retrieval_alias_map": [],
+            "retrieval_excluded_by_top_k": null,
+            "retrieval_returned_count": null,
+            "retrieval_total_matches": null,
+            "retrieved_unique_count": null,
+            "success": true,
+            "token_usage_known": true,
+            "tool_name": null,
+            "total_tokens": 734,
+            "validation_outcome": "candidate_unavailable",
+            "visible_evidence_ids": [
+              "configured_corpus:memo-010:document:snapshot:0",
+              "configured_corpus:memo-007:document:snapshot:0",
+              "configured_corpus:memo-004:document:snapshot:0",
+              "configured_corpus:memo-001:document:snapshot:0",
+              "configured_corpus:memo-009:document:snapshot:0",
+              "configured_corpus:memo-002:document:snapshot:0",
+              "configured_corpus:fiction-route-003:document:snapshot:0",
+              "configured_corpus:memo-005:document:snapshot:0"
+            ]
+          }
+        ],
+        "validation_status": "candidate_unavailable"
+      },
+      "selection": {
+        "execution_fallback_reason": "follow_up_disabled",
+        "fallback_reason": "initial_only_policy_selected",
+        "fallback_status": false,
+        "follow_up_query": "What battery diagnostic was recorded for sensor W-3?",
+        "retrieval_policy": "initial_only",
+        "selected_entity": null,
+        "selection_latency_seconds": 0.0
+      },
+      "semantic_correctness": "not_assessed"
+    },
+    "answer": null,
+    "claims": [],
+    "decision": "DEFER",
+    "elapsed_seconds": 12.0271092079347,
+    "evidence": [
+      {
+        "acquired_in_round": 1,
+        "canonical_passage_id": "memo-010",
+        "citation_alias": "E1",
+        "content": "Alder Works equipment register lists west workshop sensor W-3 as installed on 2 February 2031. The register has no later battery, calibration, or repair entries.",
+        "evidence_id": "configured_corpus:memo-010:document:snapshot:0",
+        "model_visible_in_calls": [
+          1
+        ],
+        "reader_visible_in_calls": [
+          1
+        ],
+        "record": {
+          "id": "memo-010",
+          "text": "Alder Works equipment register lists west workshop sensor W-3 as installed on 2 February 2031. The register has no later battery, calibration, or repair entries."
+        },
+        "reference": {
+          "as_of": null,
+          "dataset_version": "sha256:c5c94fc63ca43eeec669f7e0e98583e5c4216debb070850b5a58e7b020038306",
+          "field": "document",
+          "lineage": [],
+          "record_key": "memo-010",
+          "snapshot": 0,
+          "source": "configured_corpus"
+        },
+        "retained_in_final_context": true,
+        "retained_in_retrieval_context": true,
+        "retrieval_score": 7.9992392554620455,
+        "runtime_evidence_id": "configured_corpus:memo-010:document:snapshot:0",
+        "score_status": "raw_query_corpus_dependent_bm25",
+        "source_document_identity": "memo-010",
+        "source_title": null
+      },
+      {
+        "acquired_in_round": 1,
+        "canonical_passage_id": "memo-007",
+        "citation_alias": "E2",
+        "content": "Alder Works training bulletin: the fictional Sable-4 detector can report a moisture alert when its battery is low. No battery diagnostic for the west workshop sensor is included in this bulletin.",
+        "evidence_id": "configured_corpus:memo-007:document:snapshot:0",
+        "model_visible_in_calls": [
+          1
+        ],
+        "reader_visible_in_calls": [
+          1
+        ],
+        "record": {
+          "id": "memo-007",
+          "text": "Alder Works training bulletin: the fictional Sable-4 detector can report a moisture alert when its battery is low. No battery diagnostic for the west workshop sensor is included in this bulletin."
+        },
+        "reference": {
+          "as_of": null,
+          "dataset_version": "sha256:c5c94fc63ca43eeec669f7e0e98583e5c4216debb070850b5a58e7b020038306",
+          "field": "document",
+          "lineage": [],
+          "record_key": "memo-007",
+          "snapshot": 0,
+          "source": "configured_corpus"
+        },
+        "retained_in_final_context": true,
+        "retained_in_retrieval_context": true,
+        "retrieval_score": 7.8851155228944965,
+        "runtime_evidence_id": "configured_corpus:memo-007:document:snapshot:0",
+        "score_status": "raw_query_corpus_dependent_bm25",
+        "source_document_identity": "memo-007",
+        "source_title": null
+      },
+      {
+        "acquired_in_round": 1,
+        "canonical_passage_id": "memo-004",
+        "citation_alias": "E3",
+        "content": "Alder Works access report: Ivo Renn's badge opened the east archive door at 10:20 on 14 March 2031. The report does not identify what was accessed inside.",
+        "evidence_id": "configured_corpus:memo-004:document:snapshot:0",
+        "model_visible_in_calls": [
+          1
+        ],
+        "reader_visible_in_calls": [
+          1
+        ],
+        "record": {
+          "id": "memo-004",
+          "text": "Alder Works access report: Ivo Renn's badge opened the east archive door at 10:20 on 14 March 2031. The report does not identify what was accessed inside."
+        },
+        "reference": {
+          "as_of": null,
+          "dataset_version": "sha256:c5c94fc63ca43eeec669f7e0e98583e5c4216debb070850b5a58e7b020038306",
+          "field": "document",
+          "lineage": [],
+          "record_key": "memo-004",
+          "snapshot": 0,
+          "source": "configured_corpus"
+        },
+        "retained_in_final_context": true,
+        "retained_in_retrieval_context": true,
+        "retrieval_score": 3.5303612347832427,
+        "runtime_evidence_id": "configured_corpus:memo-004:document:snapshot:0",
+        "score_status": "raw_query_corpus_dependent_bm25",
+        "source_document_identity": "memo-004",
+        "source_title": null
+      },
+      {
+        "acquired_in_round": 1,
+        "canonical_passage_id": "memo-001",
+        "citation_alias": "E4",
+        "content": "Fictional organization: Alder Works. On 14 March 2031, the west workshop water sensor reported a leak at 09:10. Facilities technician Mira Sol inspected the room at 09:32 and recorded a dry floor.",
+        "evidence_id": "configured_corpus:memo-001:document:snapshot:0",
+        "model_visible_in_calls": [
+          1
+        ],
+        "reader_visible_in_calls": [
+          1
+        ],
+        "record": {
+          "id": "memo-001",
+          "text": "Fictional organization: Alder Works. On 14 March 2031, the west workshop water sensor reported a leak at 09:10. Facilities technician Mira Sol inspected the room at 09:32 and recorded a dry floor."
+        },
+        "reference": {
+          "as_of": null,
+          "dataset_version": "sha256:c5c94fc63ca43eeec669f7e0e98583e5c4216debb070850b5a58e7b020038306",
+          "field": "document",
+          "lineage": [],
+          "record_key": "memo-001",
+          "snapshot": 0,
+          "source": "configured_corpus"
+        },
+        "retained_in_final_context": true,
+        "retained_in_retrieval_context": true,
+        "retrieval_score": 3.3965512093973143,
+        "runtime_evidence_id": "configured_corpus:memo-001:document:snapshot:0",
+        "score_status": "raw_query_corpus_dependent_bm25",
+        "source_document_identity": "memo-001",
+        "source_title": null
+      },
+      {
+        "acquired_in_round": 1,
+        "canonical_passage_id": "memo-009",
+        "citation_alias": "E5",
+        "content": "Alder Works travel request: Mira Sol requested a train ticket to Bellhaven for 20 March 2031. The request was approved by Nera Vale on 16 March.",
+        "evidence_id": "configured_corpus:memo-009:document:snapshot:0",
+        "model_visible_in_calls": [
+          1
+        ],
+        "reader_visible_in_calls": [
+          1
+        ],
+        "record": {
+          "id": "memo-009",
+          "text": "Alder Works travel request: Mira Sol requested a train ticket to Bellhaven for 20 March 2031. The request was approved by Nera Vale on 16 March."
+        },
+        "reference": {
+          "as_of": null,
+          "dataset_version": "sha256:c5c94fc63ca43eeec669f7e0e98583e5c4216debb070850b5a58e7b020038306",
+          "field": "document",
+          "lineage": [],
+          "record_key": "memo-009",
+          "snapshot": 0,
+          "source": "configured_corpus"
+        },
+        "retained_in_final_context": true,
+        "retained_in_retrieval_context": true,
+        "retrieval_score": 2.926905382754735,
+        "runtime_evidence_id": "configured_corpus:memo-009:document:snapshot:0",
+        "score_status": "raw_query_corpus_dependent_bm25",
+        "source_document_identity": "memo-009",
+        "source_title": null
+      },
+      {
+        "acquired_in_round": 1,
+        "canonical_passage_id": "memo-002",
+        "citation_alias": "E6",
+        "content": "Alder Works maintenance ticket AW-204 says valve V-7 was replaced on 12 March 2031. The ticket was closed by technician Mira Sol. It does not record whether the valve caused the 14 March sensor alert.",
+        "evidence_id": "configured_corpus:memo-002:document:snapshot:0",
+        "model_visible_in_calls": [
+          1
+        ],
+        "reader_visible_in_calls": [
+          1
+        ],
+        "record": {
+          "id": "memo-002",
+          "text": "Alder Works maintenance ticket AW-204 says valve V-7 was replaced on 12 March 2031. The ticket was closed by technician Mira Sol. It does not record whether the valve caused the 14 March sensor alert."
+        },
+        "reference": {
+          "as_of": null,
+          "dataset_version": "sha256:c5c94fc63ca43eeec669f7e0e98583e5c4216debb070850b5a58e7b020038306",
+          "field": "document",
+          "lineage": [],
+          "record_key": "memo-002",
+          "snapshot": 0,
+          "source": "configured_corpus"
+        },
+        "retained_in_final_context": true,
+        "retained_in_retrieval_context": true,
+        "retrieval_score": 2.6199566764685214,
+        "runtime_evidence_id": "configured_corpus:memo-002:document:snapshot:0",
+        "score_status": "raw_query_corpus_dependent_bm25",
+        "source_document_identity": "memo-002",
+        "source_title": null
+      },
+      {
+        "acquired_in_round": 1,
+        "canonical_passage_id": "fiction-route-003",
+        "citation_alias": "E7",
+        "content": "A survey team marked three water stops along the Veyra route.",
+        "evidence_id": "configured_corpus:fiction-route-003:document:snapshot:0",
+        "model_visible_in_calls": [
+          1
+        ],
+        "reader_visible_in_calls": [
+          1
+        ],
+        "record": {
+          "canonical_passage_id": "fiction-route-003",
+          "id": "fiction-route-003",
+          "source_document_id": "fiction-doc-route-note-3",
+          "source_title": "Veyra Survey Note 3",
+          "text": "A survey team marked three water stops along the Veyra route."
+        },
+        "reference": {
+          "as_of": null,
+          "dataset_version": "sha256:c5c94fc63ca43eeec669f7e0e98583e5c4216debb070850b5a58e7b020038306",
+          "field": "document",
+          "lineage": [],
+          "record_key": "fiction-route-003",
+          "snapshot": 0,
+          "source": "configured_corpus"
+        },
+        "retained_in_final_context": true,
+        "retained_in_retrieval_context": true,
+        "retrieval_score": 2.5544788305669,
+        "runtime_evidence_id": "configured_corpus:fiction-route-003:document:snapshot:0",
+        "score_status": "raw_query_corpus_dependent_bm25",
+        "source_document_identity": "fiction-doc-route-note-3",
+        "source_title": "Veyra Survey Note 3"
+      },
+      {
+        "acquired_in_round": 1,
+        "canonical_passage_id": "memo-005",
+        "citation_alias": "E8",
+        "content": "Alder Works incident note, authored by supervisor Nera Vale on 15 March 2031, states that the west workshop leak was confirmed on 14 March. The note gives no inspection evidence or source for this conclusion.",
+        "evidence_id": "configured_corpus:memo-005:document:snapshot:0",
+        "model_visible_in_calls": [
+          1
+        ],
+        "reader_visible_in_calls": [
+          1
+        ],
+        "record": {
+          "id": "memo-005",
+          "text": "Alder Works incident note, authored by supervisor Nera Vale on 15 March 2031, states that the west workshop leak was confirmed on 14 March. The note gives no inspection evidence or source for this conclusion."
+        },
+        "reference": {
+          "as_of": null,
+          "dataset_version": "sha256:c5c94fc63ca43eeec669f7e0e98583e5c4216debb070850b5a58e7b020038306",
+          "field": "document",
+          "lineage": [],
+          "record_key": "memo-005",
+          "snapshot": 0,
+          "source": "configured_corpus"
+        },
+        "retained_in_final_context": true,
+        "retained_in_retrieval_context": true,
+        "retrieval_score": 2.5297875670040924,
+        "runtime_evidence_id": "configured_corpus:memo-005:document:snapshot:0",
+        "score_status": "raw_query_corpus_dependent_bm25",
+        "source_document_identity": "memo-005",
+        "source_title": null
+      }
+    ],
+    "execution_configuration": {
+      "effective_budget": {
+        "acquisition_max_seconds": null,
+        "max_cost": 0.0,
+        "max_iterations": 8,
+        "max_retries": 0,
+        "max_seconds": 120.0,
+        "max_tokens": 12000,
+        "max_tool_calls": 8,
+        "reporting_max_seconds": null,
+        "reporting_reserve_seconds": 0.0
+      },
+      "follow_up_passage_budget": 0,
+      "follow_up_query_rule": "none; initial-only action",
+      "follow_up_rounds": 0,
+      "index_build_seconds": 0.0,
+      "index_reused": true,
+      "indexing_config": "ua009a-text-source-title-v1",
+      "initial_retrieval_size": 8,
+      "reader_prompt_version": "ua006a-direct-answer-v1",
+      "retrieval_policy": "initial_only",
+      "selection_latency_seconds": 0.0,
+      "selector_version": null,
+      "strategy": "initial_only"
+    },
+    "generation_configuration": {
+      "application_output_token_limit": 384,
+      "effective_output_token_limit": 384,
+      "effective_output_token_limit_status": "application_and_provider_limits",
+      "keep_alive": "0",
+      "num_ctx": 8192,
+      "num_predict": 384,
+      "provider_output_token_limit": 384,
+      "seed": null,
+      "temperature": 0.0,
+      "timeout_seconds": 120
+    },
+    "model_reported_uncertainty": null,
+    "prompt_identity": {
+      "sha256": "fe79255c3b4c3cbdce96be240e94c7a0cf5ba34f93a5353bbf35635176bcf971",
+      "version": "ua006a-direct-answer-v1"
+    },
+    "provisional_candidate": {
+      "answer": null,
+      "candidate_status": "null_candidate",
+      "citation_aliases": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "citations": [
+        "configured_corpus:memo-010:document:snapshot:0",
+        "configured_corpus:memo-007:document:snapshot:0",
+        "configured_corpus:memo-001:document:snapshot:0"
+      ],
+      "citations_present": true,
+      "citations_valid_visible": true,
+      "error": null,
+      "execution_status": "successful_provider_response",
+      "latency_seconds": 12.017273125,
+      "model_id": "qwen3:8b",
+      "operationally_accepted": false,
+      "prompt_version": "ua006a-direct-answer-v1",
+      "raw_model_output": "{\"model\":\"qwen3:8b\",\"created_at\":\"2026-12-29T23:34:05.310201Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\":null,\\\"citations\\\":[\\\"E1\\\",\\\"E2\\\",\\\"E4\\\"]}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":12017273125,\"load_duration\":4336729250,\"prompt_eval_count\":716,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":6166132000,\"eval_count\":18,\"eval_duration\":1483698000}",
+      "request_elapsed_seconds": 12.023209334001876,
+      "response_finish_reason": "stop",
+      "schema_version": "ua006a-direct-answer-schema-v1",
+      "token_usage": {
+        "completion_tokens": 18,
+        "prompt_tokens": 716,
+        "provider_total_duration_ns": 12017273125,
+        "total_tokens": 734,
+        "usage_components_known": {
+          "completion": true,
+          "prompt": true
+        },
+        "usage_known": true
+      },
+      "trace": [
+        {
+          "accumulated_context_excluded_count": null,
+          "acquired_canonical_ids": [],
+          "acquired_unique_count": null,
+          "acquisition_round": null,
+          "actor": "reasoner",
+          "authorized_document_count": null,
+          "budget_tool_calls_limit": 0,
+          "budget_tool_calls_used": 0,
+          "calls": 0,
+          "canonical_evidence_ids": [
+            "configured_corpus:memo-010:document:snapshot:0",
+            "configured_corpus:memo-007:document:snapshot:0",
+            "configured_corpus:memo-004:document:snapshot:0",
+            "configured_corpus:memo-001:document:snapshot:0",
+            "configured_corpus:memo-009:document:snapshot:0",
+            "configured_corpus:memo-002:document:snapshot:0",
+            "configured_corpus:fiction-route-003:document:snapshot:0",
+            "configured_corpus:memo-005:document:snapshot:0"
+          ],
+          "claim_evidence_ids": [],
+          "claim_validation": [],
+          "context_bytes": null,
+          "context_excluded_count": null,
+          "context_retained_canonical_ids": [],
+          "context_retained_unique_count": null,
+          "context_truncated": null,
+          "decision": "unavailable",
+          "estimated_prompt_tokens": null,
+          "event": "answer_generation",
+          "evidence_count": 8,
+          "evidence_ids": [
+            "configured_corpus:memo-010:document:snapshot:0",
+            "configured_corpus:memo-007:document:snapshot:0",
+            "configured_corpus:memo-004:document:snapshot:0",
+            "configured_corpus:memo-001:document:snapshot:0",
+            "configured_corpus:memo-009:document:snapshot:0",
+            "configured_corpus:memo-002:document:snapshot:0",
+            "configured_corpus:fiction-route-003:document:snapshot:0",
+            "configured_corpus:memo-005:document:snapshot:0"
+          ],
+          "explanation": "",
+          "failure_code": null,
+          "input_tokens": 716,
+          "investigation_acquired_unique_count": null,
+          "investigation_model_visible_unique_count": null,
+          "investigation_retrieved_unique_count": null,
+          "investigation_summary": {},
+          "iteration": 1,
+          "model_visible_canonical_ids": [],
+          "model_visible_unique_count": null,
+          "newly_acquired_evidence_count": null,
+          "outcome_code": null,
+          "output_tokens": 18,
+          "passages": [],
+          "prompt_identities": [],
+          "prompt_version": "ua006a-direct-answer-v1",
+          "proposed_decision": null,
+          "provider_invoked": true,
+          "provider_response_received": true,
+          "provisional_candidate": null,
+          "purpose": "concise evidence-grounded answer candidate",
+          "query": null,
+          "query_term_count": null,
+          "raw_model_output": "{\"model\":\"qwen3:8b\",\"created_at\":\"2026-12-29T23:34:05.310201Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\":null,\\\"citations\\\":[\\\"E1\\\",\\\"E2\\\",\\\"E4\\\"]}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":12017273125,\"load_duration\":4336729250,\"prompt_eval_count\":716,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":6166132000,\"eval_count\":18,\"eval_duration\":1483698000}",
+          "reason_code": null,
+          "reasoning_alias_map": [],
+          "reasoning_latency_seconds": 12.017273125,
+          "reasoning_token_usage": null,
+          "reasoning_token_usage_known": null,
+          "requested_operations": 1,
+          "requested_output_tokens": null,
+          "retrieval_alias_map": [],
+          "retrieval_excluded_by_top_k": null,
+          "retrieval_returned_count": null,
+          "retrieval_total_matches": null,
+          "retrieved_unique_count": null,
+          "success": true,
+          "token_usage_known": true,
+          "tool_name": null,
+          "total_tokens": 734,
+          "validation_outcome": "candidate_unavailable",
+          "visible_evidence_ids": [
+            "configured_corpus:memo-010:document:snapshot:0",
+            "configured_corpus:memo-007:document:snapshot:0",
+            "configured_corpus:memo-004:document:snapshot:0",
+            "configured_corpus:memo-001:document:snapshot:0",
+            "configured_corpus:memo-009:document:snapshot:0",
+            "configured_corpus:memo-002:document:snapshot:0",
+            "configured_corpus:fiction-route-003:document:snapshot:0",
+            "configured_corpus:memo-005:document:snapshot:0"
+          ]
+        }
+      ],
+      "validation_status": "candidate_unavailable"
+    },
+    "question": "What battery diagnostic was recorded for sensor W-3?",
+    "reason": "candidate_unavailable",
+    "reason_code": "candidate_unavailable",
+    "resource_usage": {
+      "additional_evidence_count": 0,
+      "budget": {
+        "acquisition_max_seconds": null,
+        "max_cost": 0.0,
+        "max_iterations": 8,
+        "max_retries": 0,
+        "max_seconds": 120.0,
+        "max_tokens": 12000,
+        "max_tool_calls": 8,
+        "reporting_max_seconds": null,
+        "reporting_reserve_seconds": 0.0
+      },
+      "context_excluded_evidence_count": 0,
+      "context_retained_evidence_count": 8,
+      "cost": null,
+      "cost_measurement_available": false,
+      "elapsed_seconds": 12.0271092079347,
+      "entity_discovery_model_calls": 0,
+      "estimated_reader_prompt_tokens": 1554,
+      "estimated_reader_required_tokens": 1938,
+      "evidence_count": 8,
+      "failed_provider_invocations": 0,
+      "initial_evidence_count": 8,
+      "invalid_model_outputs": 0,
+      "known_token_subtotal": 734,
+      "model_calls": 1,
+      "post_call_token_budget_exceeded": false,
+      "provider_invocations": 1,
+      "provider_latency_seconds": 12.017273125,
+      "provider_reported_completion_tokens": 18,
+      "provider_reported_prompt_tokens": 716,
+      "provider_reported_total_tokens": 734,
+      "reader_budget_check": "pre_call_estimate_within_budget",
+      "reader_timeout_seconds": 119.9976410829695,
+      "reader_visible_evidence_count": 8,
+      "remaining_token_budget_before_reader": 12000,
+      "retrieval_attempts": 1,
+      "retrieval_calls": 1,
+      "retrieval_context_excluded_evidence_count": 0,
+      "retrieval_latency_seconds": 0.00048637494910508394,
+      "shared_operations_used": 2,
+      "successful_provider_responses": 1,
+      "token_accounting_source": "provider_reported",
+      "token_measurement_available": true,
+      "tokens": 734
+    },
+    "strategy": "initial_only",
+    "trace": [
+      {
+        "accumulated_context_excluded_count": null,
+        "acquired_canonical_ids": [
+          "memo-010",
+          "memo-007",
+          "memo-004",
+          "memo-001",
+          "memo-009",
+          "memo-002",
+          "fiction-route-003",
+          "memo-005"
+        ],
+        "acquired_unique_count": 8,
+        "acquisition_round": null,
+        "actor": "initial_only",
+        "authorized_document_count": 22,
+        "budget_tool_calls_limit": 8,
+        "budget_tool_calls_used": 1,
+        "calls": 1,
+        "canonical_evidence_ids": [
+          "memo-010",
+          "memo-007",
+          "memo-004",
+          "memo-001",
+          "memo-009",
+          "memo-002",
+          "fiction-route-003",
+          "memo-005"
+        ],
+        "claim_evidence_ids": [],
+        "claim_validation": [],
+        "context_bytes": 3609,
+        "context_excluded_count": 0,
+        "context_retained_canonical_ids": [
+          "memo-010",
+          "memo-007",
+          "memo-004",
+          "memo-001",
+          "memo-009",
+          "memo-002",
+          "fiction-route-003",
+          "memo-005"
+        ],
+        "context_retained_unique_count": 8,
+        "context_truncated": false,
+        "decision": null,
+        "estimated_prompt_tokens": null,
+        "event": "tool_call",
+        "evidence_count": 8,
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "explanation": "",
+        "failure_code": null,
+        "input_tokens": null,
+        "investigation_acquired_unique_count": null,
+        "investigation_model_visible_unique_count": null,
+        "investigation_retrieved_unique_count": null,
+        "investigation_summary": {
+          "fallback_reason": "initial_only_policy_selected",
+          "fallback_status": false,
+          "follow_up_query": "What battery diagnostic was recorded for sensor W-3?",
+          "input_evidence_identities": [
+            {
+              "canonical_passage_id": "memo-010",
+              "evidence_id": "configured_corpus:memo-010:document:snapshot:0",
+              "retrieval_rank": 1,
+              "source_document_identity": "memo-010",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-007",
+              "evidence_id": "configured_corpus:memo-007:document:snapshot:0",
+              "retrieval_rank": 2,
+              "source_document_identity": "memo-007",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-004",
+              "evidence_id": "configured_corpus:memo-004:document:snapshot:0",
+              "retrieval_rank": 3,
+              "source_document_identity": "memo-004",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-001",
+              "evidence_id": "configured_corpus:memo-001:document:snapshot:0",
+              "retrieval_rank": 4,
+              "source_document_identity": "memo-001",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-009",
+              "evidence_id": "configured_corpus:memo-009:document:snapshot:0",
+              "retrieval_rank": 5,
+              "source_document_identity": "memo-009",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-002",
+              "evidence_id": "configured_corpus:memo-002:document:snapshot:0",
+              "retrieval_rank": 6,
+              "source_document_identity": "memo-002",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "fiction-route-003",
+              "evidence_id": "configured_corpus:fiction-route-003:document:snapshot:0",
+              "retrieval_rank": 7,
+              "source_document_identity": "fiction-doc-route-note-3",
+              "source_title": "Veyra Survey Note 3"
+            },
+            {
+              "canonical_passage_id": "memo-005",
+              "evidence_id": "configured_corpus:memo-005:document:snapshot:0",
+              "retrieval_rank": 8,
+              "source_document_identity": "memo-005",
+              "source_title": ""
+            }
+          ],
+          "retrieval_policy": "initial_only",
+          "selected_entity": null
+        },
+        "iteration": 1,
+        "model_visible_canonical_ids": [],
+        "model_visible_unique_count": null,
+        "newly_acquired_evidence_count": 8,
+        "outcome_code": "top_k_limited",
+        "output_tokens": null,
+        "passages": [],
+        "prompt_identities": [],
+        "prompt_version": null,
+        "proposed_decision": null,
+        "provider_invoked": null,
+        "provider_response_received": null,
+        "provisional_candidate": null,
+        "purpose": "initial BM25 retrieval",
+        "query": "What battery diagnostic was recorded for sensor W-3?",
+        "query_term_count": 9,
+        "raw_model_output": null,
+        "reason_code": null,
+        "reasoning_alias_map": [],
+        "reasoning_latency_seconds": null,
+        "reasoning_token_usage": null,
+        "reasoning_token_usage_known": null,
+        "requested_operations": 0,
+        "requested_output_tokens": null,
+        "retrieval_alias_map": [
+          [
+            "E1",
+            "configured_corpus:memo-010:document:snapshot:0"
+          ],
+          [
+            "E2",
+            "configured_corpus:memo-007:document:snapshot:0"
+          ],
+          [
+            "E3",
+            "configured_corpus:memo-004:document:snapshot:0"
+          ],
+          [
+            "E4",
+            "configured_corpus:memo-001:document:snapshot:0"
+          ],
+          [
+            "E5",
+            "configured_corpus:memo-009:document:snapshot:0"
+          ],
+          [
+            "E6",
+            "configured_corpus:memo-002:document:snapshot:0"
+          ],
+          [
+            "E7",
+            "configured_corpus:fiction-route-003:document:snapshot:0"
+          ],
+          [
+            "E8",
+            "configured_corpus:memo-005:document:snapshot:0"
+          ]
+        ],
+        "retrieval_excluded_by_top_k": 2,
+        "retrieval_returned_count": 8,
+        "retrieval_total_matches": 10,
+        "retrieved_unique_count": 8,
+        "success": true,
+        "token_usage_known": null,
+        "tool_name": "bm25_evidence",
+        "total_tokens": null,
+        "validation_outcome": null,
+        "visible_evidence_ids": []
+      },
+      {
+        "accumulated_context_excluded_count": null,
+        "acquired_canonical_ids": [],
+        "acquired_unique_count": null,
+        "acquisition_round": null,
+        "actor": "investigator_retrieval_policy",
+        "authorized_document_count": null,
+        "budget_tool_calls_limit": 0,
+        "budget_tool_calls_used": 0,
+        "calls": 0,
+        "canonical_evidence_ids": [],
+        "claim_evidence_ids": [],
+        "claim_validation": [],
+        "context_bytes": null,
+        "context_excluded_count": null,
+        "context_retained_canonical_ids": [],
+        "context_retained_unique_count": null,
+        "context_truncated": null,
+        "decision": "stop",
+        "estimated_prompt_tokens": null,
+        "event": "retrieval_policy",
+        "evidence_count": 0,
+        "evidence_ids": [
+          "configured_corpus:memo-010:document:snapshot:0",
+          "configured_corpus:memo-007:document:snapshot:0",
+          "configured_corpus:memo-004:document:snapshot:0",
+          "configured_corpus:memo-001:document:snapshot:0",
+          "configured_corpus:memo-009:document:snapshot:0",
+          "configured_corpus:memo-002:document:snapshot:0",
+          "configured_corpus:fiction-route-003:document:snapshot:0",
+          "configured_corpus:memo-005:document:snapshot:0"
+        ],
+        "explanation": "",
+        "failure_code": null,
+        "input_tokens": null,
+        "investigation_acquired_unique_count": null,
+        "investigation_model_visible_unique_count": null,
+        "investigation_retrieved_unique_count": null,
+        "investigation_summary": {
+          "fallback_reason": "initial_only_policy_selected",
+          "fallback_status": false,
+          "follow_up_query": "What battery diagnostic was recorded for sensor W-3?",
+          "input_evidence_identities": [
+            {
+              "canonical_passage_id": "memo-010",
+              "evidence_id": "configured_corpus:memo-010:document:snapshot:0",
+              "retrieval_rank": 1,
+              "source_document_identity": "memo-010",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-007",
+              "evidence_id": "configured_corpus:memo-007:document:snapshot:0",
+              "retrieval_rank": 2,
+              "source_document_identity": "memo-007",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-004",
+              "evidence_id": "configured_corpus:memo-004:document:snapshot:0",
+              "retrieval_rank": 3,
+              "source_document_identity": "memo-004",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-001",
+              "evidence_id": "configured_corpus:memo-001:document:snapshot:0",
+              "retrieval_rank": 4,
+              "source_document_identity": "memo-001",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-009",
+              "evidence_id": "configured_corpus:memo-009:document:snapshot:0",
+              "retrieval_rank": 5,
+              "source_document_identity": "memo-009",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-002",
+              "evidence_id": "configured_corpus:memo-002:document:snapshot:0",
+              "retrieval_rank": 6,
+              "source_document_identity": "memo-002",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "fiction-route-003",
+              "evidence_id": "configured_corpus:fiction-route-003:document:snapshot:0",
+              "retrieval_rank": 7,
+              "source_document_identity": "fiction-doc-route-note-3",
+              "source_title": "Veyra Survey Note 3"
+            },
+            {
+              "canonical_passage_id": "memo-005",
+              "evidence_id": "configured_corpus:memo-005:document:snapshot:0",
+              "retrieval_rank": 8,
+              "source_document_identity": "memo-005",
+              "source_title": ""
+            }
+          ],
+          "retrieval_policy": "initial_only",
+          "selected_entity": null
+        },
+        "iteration": 1,
+        "model_visible_canonical_ids": [],
+        "model_visible_unique_count": null,
+        "newly_acquired_evidence_count": null,
+        "outcome_code": null,
+        "output_tokens": null,
+        "passages": [],
+        "prompt_identities": [],
+        "prompt_version": null,
+        "proposed_decision": null,
+        "provider_invoked": null,
+        "provider_response_received": null,
+        "provisional_candidate": null,
+        "purpose": "stop after initial evidence; no follow-up retrieval",
+        "query": "What battery diagnostic was recorded for sensor W-3?",
+        "query_term_count": null,
+        "raw_model_output": null,
+        "reason_code": null,
+        "reasoning_alias_map": [],
+        "reasoning_latency_seconds": null,
+        "reasoning_token_usage": null,
+        "reasoning_token_usage_known": null,
+        "requested_operations": 0,
+        "requested_output_tokens": null,
+        "retrieval_alias_map": [],
+        "retrieval_excluded_by_top_k": null,
+        "retrieval_returned_count": null,
+        "retrieval_total_matches": null,
+        "retrieved_unique_count": null,
+        "success": true,
+        "token_usage_known": null,
+        "tool_name": null,
+        "total_tokens": null,
+        "validation_outcome": null,
+        "visible_evidence_ids": []
+      },
+      {
+        "accumulated_context_excluded_count": null,
+        "acquired_canonical_ids": [],
+        "acquired_unique_count": null,
+        "acquisition_round": null,
+        "actor": "investigator_direct_reader",
+        "authorized_document_count": null,
+        "budget_tool_calls_limit": 0,
+        "budget_tool_calls_used": 0,
+        "calls": 1,
+        "canonical_evidence_ids": [
+          "memo-010",
+          "memo-007",
+          "memo-004",
+          "memo-001",
+          "memo-009",
+          "memo-002",
+          "fiction-route-003",
+          "memo-005"
+        ],
+        "claim_evidence_ids": [],
+        "claim_validation": [],
+        "context_bytes": null,
+        "context_excluded_count": null,
+        "context_retained_canonical_ids": [],
+        "context_retained_unique_count": null,
+        "context_truncated": null,
+        "decision": "rejected",
+        "estimated_prompt_tokens": null,
+        "event": "answer_generation",
+        "evidence_count": 8,
+        "evidence_ids": [
+          "configured_corpus:memo-010:document:snapshot:0",
+          "configured_corpus:memo-007:document:snapshot:0",
+          "configured_corpus:memo-004:document:snapshot:0",
+          "configured_corpus:memo-001:document:snapshot:0",
+          "configured_corpus:memo-009:document:snapshot:0",
+          "configured_corpus:memo-002:document:snapshot:0",
+          "configured_corpus:fiction-route-003:document:snapshot:0",
+          "configured_corpus:memo-005:document:snapshot:0"
+        ],
+        "explanation": "",
+        "failure_code": null,
+        "input_tokens": 716,
+        "investigation_acquired_unique_count": null,
+        "investigation_model_visible_unique_count": null,
+        "investigation_retrieved_unique_count": null,
+        "investigation_summary": {},
+        "iteration": 3,
+        "model_visible_canonical_ids": [],
+        "model_visible_unique_count": null,
+        "newly_acquired_evidence_count": null,
+        "outcome_code": null,
+        "output_tokens": 18,
+        "passages": [],
+        "prompt_identities": [],
+        "prompt_version": "ua006a-direct-answer-v1",
+        "proposed_decision": null,
+        "provider_invoked": true,
+        "provider_response_received": true,
+        "provisional_candidate": null,
+        "purpose": "one direct answer over accumulated evidence",
+        "query": null,
+        "query_term_count": null,
+        "raw_model_output": "{\"model\":\"qwen3:8b\",\"created_at\":\"2026-12-29T23:34:05.310201Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"answer\\\":null,\\\"citations\\\":[\\\"E1\\\",\\\"E2\\\",\\\"E4\\\"]}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":12017273125,\"load_duration\":4336729250,\"prompt_eval_count\":716,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":6166132000,\"eval_count\":18,\"eval_duration\":1483698000}",
+        "reason_code": null,
+        "reasoning_alias_map": [],
+        "reasoning_latency_seconds": 12.017273125,
+        "reasoning_token_usage": null,
+        "reasoning_token_usage_known": null,
+        "requested_operations": 0,
+        "requested_output_tokens": null,
+        "retrieval_alias_map": [],
+        "retrieval_excluded_by_top_k": null,
+        "retrieval_returned_count": null,
+        "retrieval_total_matches": null,
+        "retrieved_unique_count": null,
+        "success": true,
+        "token_usage_known": true,
+        "tool_name": null,
+        "total_tokens": 734,
+        "validation_outcome": "candidate_unavailable",
+        "visible_evidence_ids": [
+          "configured_corpus:memo-010:document:snapshot:0",
+          "configured_corpus:memo-007:document:snapshot:0",
+          "configured_corpus:memo-004:document:snapshot:0",
+          "configured_corpus:memo-001:document:snapshot:0",
+          "configured_corpus:memo-009:document:snapshot:0",
+          "configured_corpus:memo-002:document:snapshot:0",
+          "configured_corpus:fiction-route-003:document:snapshot:0",
+          "configured_corpus:memo-005:document:snapshot:0"
+        ]
+      },
+      {
+        "accumulated_context_excluded_count": null,
+        "acquired_canonical_ids": [],
+        "acquired_unique_count": null,
+        "acquisition_round": null,
+        "actor": "initial_only_investigator",
+        "authorized_document_count": null,
+        "budget_tool_calls_limit": 0,
+        "budget_tool_calls_used": 0,
+        "calls": 0,
+        "canonical_evidence_ids": [],
+        "claim_evidence_ids": [],
+        "claim_validation": [],
+        "context_bytes": null,
+        "context_excluded_count": null,
+        "context_retained_canonical_ids": [],
+        "context_retained_unique_count": null,
+        "context_truncated": null,
+        "decision": "DEFER",
+        "estimated_prompt_tokens": null,
+        "event": "decision",
+        "evidence_count": 0,
+        "evidence_ids": [],
+        "explanation": "candidate_unavailable",
+        "failure_code": null,
+        "input_tokens": null,
+        "investigation_acquired_unique_count": null,
+        "investigation_model_visible_unique_count": null,
+        "investigation_retrieved_unique_count": null,
+        "investigation_summary": {
+          "fallback_reason": "initial_only_policy_selected",
+          "fallback_status": false,
+          "follow_up_query": "What battery diagnostic was recorded for sensor W-3?",
+          "input_evidence_identities": [
+            {
+              "canonical_passage_id": "memo-010",
+              "evidence_id": "configured_corpus:memo-010:document:snapshot:0",
+              "retrieval_rank": 1,
+              "source_document_identity": "memo-010",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-007",
+              "evidence_id": "configured_corpus:memo-007:document:snapshot:0",
+              "retrieval_rank": 2,
+              "source_document_identity": "memo-007",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-004",
+              "evidence_id": "configured_corpus:memo-004:document:snapshot:0",
+              "retrieval_rank": 3,
+              "source_document_identity": "memo-004",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-001",
+              "evidence_id": "configured_corpus:memo-001:document:snapshot:0",
+              "retrieval_rank": 4,
+              "source_document_identity": "memo-001",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-009",
+              "evidence_id": "configured_corpus:memo-009:document:snapshot:0",
+              "retrieval_rank": 5,
+              "source_document_identity": "memo-009",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "memo-002",
+              "evidence_id": "configured_corpus:memo-002:document:snapshot:0",
+              "retrieval_rank": 6,
+              "source_document_identity": "memo-002",
+              "source_title": ""
+            },
+            {
+              "canonical_passage_id": "fiction-route-003",
+              "evidence_id": "configured_corpus:fiction-route-003:document:snapshot:0",
+              "retrieval_rank": 7,
+              "source_document_identity": "fiction-doc-route-note-3",
+              "source_title": "Veyra Survey Note 3"
+            },
+            {
+              "canonical_passage_id": "memo-005",
+              "evidence_id": "configured_corpus:memo-005:document:snapshot:0",
+              "retrieval_rank": 8,
+              "source_document_identity": "memo-005",
+              "source_title": ""
+            }
+          ],
+          "retrieval_policy": "initial_only",
+          "selected_entity": null
+        },
+        "iteration": 2,
+        "model_visible_canonical_ids": [],
+        "model_visible_unique_count": null,
+        "newly_acquired_evidence_count": null,
+        "outcome_code": null,
+        "output_tokens": null,
+        "passages": [],
+        "prompt_identities": [],
+        "prompt_version": null,
+        "proposed_decision": null,
+        "provider_invoked": null,
+        "provider_response_received": null,
+        "provisional_candidate": null,
+        "purpose": "finish initial-only investigation",
+        "query": null,
+        "query_term_count": null,
+        "raw_model_output": null,
+        "reason_code": "candidate_unavailable",
+        "reasoning_alias_map": [],
+        "reasoning_latency_seconds": null,
+        "reasoning_token_usage": null,
+        "reasoning_token_usage_known": false,
+        "requested_operations": 0,
+        "requested_output_tokens": null,
+        "retrieval_alias_map": [],
+        "retrieval_excluded_by_top_k": null,
+        "retrieval_returned_count": null,
+        "retrieval_total_matches": null,
+        "retrieved_unique_count": null,
+        "success": null,
+        "token_usage_known": null,
+        "tool_name": null,
+        "total_tokens": null,
+        "validation_outcome": null,
+        "visible_evidence_ids": []
+      }
+    ]
+  }
+}

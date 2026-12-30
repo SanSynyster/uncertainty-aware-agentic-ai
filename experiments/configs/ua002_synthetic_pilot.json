@@ -1,0 +1,41 @@
+{
+  "dataset": {
+    "kind": "synthetic_json",
+    "path": "../../benchmarks/datasets/ua002_synthetic_v1.json",
+    "selection_version": "UA-002-SYNTHETIC-REVISED-257",
+    "count": 12,
+    "exclude_case_ids": [
+      "syn-40",
+      "syn-34",
+      "syn-14",
+      "syn-25",
+      "syn-48",
+      "syn-18",
+      "syn-10",
+      "syn-15",
+      "syn-01",
+      "syn-32",
+      "syn-39",
+      "syn-45",
+      "syn-23",
+      "syn-27",
+      "syn-04",
+      "syn-29",
+      "syn-38",
+      "syn-33",
+      "syn-11",
+      "syn-37",
+      "syn-17",
+      "syn-07",
+      "syn-19",
+      "syn-08"
+    ]
+  },
+  "model": "qwen3:4b",
+  "output_dir": "../../evaluations/local_llm_runs/ua002/synthetic_qwen3_4b_revised",
+  "budgets": {
+    "max_tokens": 12000,
+    "max_seconds": 180,
+    "max_operations": 20
+  }
+}

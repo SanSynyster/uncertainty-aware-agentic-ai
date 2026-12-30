@@ -1,0 +1,25 @@
+{
+  "fixture_schema": "ua010d-browser-fixtures-v1",
+  "prepared_on": "2026-12-30",
+  "source_directory": "user Downloads folder (path omitted)",
+  "sources": {
+    "comparison": {
+      "filename": "investigation-comparison.json",
+      "sha256": "c66cc34d586a600a1024d234b3a49e756a8edbba7803099660e7873d35d7e779",
+      "bytes": 213327,
+      "export_schema": "uaai-investigation-comparison-v1"
+    },
+    "insufficient": {
+      "filename": "investigation-result.json",
+      "sha256": "2c2daf80fd361b52024b30c94ee6edb57cc04a8f2f2f35a361fb93bb75654f5c",
+      "bytes": 52330,
+      "export_schema": "uaai-investigation-studio-export-v1"
+    },
+    "diagnostic": {
+      "filename": "uncertainty-diagnostic.json",
+      "sha256": "b9d48f4d2daaa1929c8ea39b7d87ca4d3fa68b9bbcab2903460edd7b897de282",
+      "bytes": 71160,
+      "export_schema": "uaai-investigation-studio-export-v1"
+    }
+  }
+}

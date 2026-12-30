@@ -1,0 +1,12 @@
+[
+  {"id":"memo-001","text":"Fictional organization: Alder Works. On 14 March 2031, the west workshop water sensor reported a leak at 09:10. Facilities technician Mira Sol inspected the room at 09:32 and recorded a dry floor."},
+  {"id":"memo-002","text":"Alder Works maintenance ticket AW-204 says valve V-7 was replaced on 12 March 2031. The ticket was closed by technician Mira Sol. It does not record whether the valve caused the 14 March sensor alert."},
+  {"id":"memo-003","text":"Alder Works visitor log: Ivo Renn entered the west workshop at 08:55 on 14 March 2031 and left at 09:05. The log contains no purpose or activity details."},
+  {"id":"memo-004","text":"Alder Works access report: Ivo Renn's badge opened the east archive door at 10:20 on 14 March 2031. The report does not identify what was accessed inside."},
+  {"id":"memo-005","text":"Alder Works incident note, authored by supervisor Nera Vale on 15 March 2031, states that the west workshop leak was confirmed on 14 March. The note gives no inspection evidence or source for this conclusion."},
+  {"id":"memo-006","text":"Alder Works facilities summary, authored by Mira Sol on 15 March 2031, says no water leak was found in the west workshop on 14 March. The summary cites the 09:32 inspection, but does not explain the sensor alert."},
+  {"id":"memo-007","text":"Alder Works training bulletin: the fictional Sable-4 detector can report a moisture alert when its battery is low. No battery diagnostic for the west workshop sensor is included in this bulletin."},
+  {"id":"memo-008","text":"Alder Works cafeteria inventory lists 18 tins of tea and 7 boxes of biscuits delivered on 13 March 2031."},
+  {"id":"memo-009","text":"Alder Works travel request: Mira Sol requested a train ticket to Bellhaven for 20 March 2031. The request was approved by Nera Vale on 16 March."},
+  {"id":"memo-010","text":"Alder Works equipment register lists west workshop sensor W-3 as installed on 2 February 2031. The register has no later battery, calibration, or repair entries."}
+]

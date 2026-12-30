@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fiction-route-001",
+    "canonical_passage_id": "fiction-route-001",
+    "source_document_id": "fiction-doc-route-archive",
+    "source_title": "Veyra Route Archive",
+    "text": "The Veyra route was mapped by cartographer Nilo Venn. The record does not name the observatory he founded."
+  },
+  {
+    "id": "fiction-route-002",
+    "canonical_passage_id": "fiction-route-002",
+    "source_document_id": "fiction-doc-route-note-2",
+    "source_title": "Veyra Survey Note 2",
+    "text": "The Veyra route crosses the northern ridge. This note contains no biography of its cartographer."
+  },
+  {
+    "id": "fiction-route-003",
+    "canonical_passage_id": "fiction-route-003",
+    "source_document_id": "fiction-doc-route-note-3",
+    "source_title": "Veyra Survey Note 3",
+    "text": "A survey team marked three water stops along the Veyra route."
+  },
+  {
+    "id": "fiction-route-004",
+    "canonical_passage_id": "fiction-route-004",
+    "source_document_id": "fiction-doc-route-note-4",
+    "source_title": "Veyra Survey Note 4",
+    "text": "The route archive lists a map revision from the year 2041."
+  },
+  {
+    "id": "fiction-route-005",
+    "canonical_passage_id": "fiction-route-005",
+    "source_document_id": "fiction-doc-route-note-5",
+    "source_title": "Veyra Survey Note 5",
+    "text": "Cartographers used a brass compass during the Veyra expedition."
+  },
+  {
+    "id": "fiction-route-006",
+    "canonical_passage_id": "fiction-route-006",
+    "source_document_id": "fiction-doc-route-note-6",
+    "source_title": "Veyra Survey Note 6",
+    "text": "The local survey describes hills and footpaths north of Veyra."
+  },
+  {
+    "id": "fiction-route-007",
+    "canonical_passage_id": "fiction-route-007",
+    "source_document_id": "fiction-doc-route-note-7",
+    "source_title": "Veyra Survey Note 7",
+    "text": "A route ledger records two overnight camps near the river."
+  },
+  {
+    "id": "fiction-route-008",
+    "canonical_passage_id": "fiction-route-008",
+    "source_document_id": "fiction-doc-route-note-8",
+    "source_title": "Veyra Survey Note 8",
+    "text": "The archive's field notes describe a bridge repaired in 2040."
+  },
+  {
+    "id": "fiction-route-009",
+    "canonical_passage_id": "fiction-route-009",
+    "source_document_id": "fiction-doc-route-note-9",
+    "source_title": "Veyra Survey Note 9",
+    "text": "Cartographer notes describe the Veyra route mapping and archive work."
+  },
+  {
+    "id": "fiction-route-010",
+    "canonical_passage_id": "fiction-route-010",
+    "source_document_id": "fiction-doc-route-note-10",
+    "source_title": "Veyra Survey Note 10",
+    "text": "The Veyra route mapping archive includes a cartographer's field sketch."
+  },
+  {
+    "id": "fiction-route-011",
+    "canonical_passage_id": "fiction-route-011",
+    "source_document_id": "fiction-doc-route-note-11",
+    "source_title": "Veyra Survey Note 11",
+    "text": "A cartographer revised the Veyra route map in 2041."
+  },
+  {
+    "id": "fiction-nilo-001",
+    "canonical_passage_id": "fiction-nilo-001",
+    "source_document_id": "fiction-doc-nilo-venn",
+    "source_title": "Nilo Venn",
+    "text": "Nilo Venn founded Ardent Observatory in 2042."
+  }
+]

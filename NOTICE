@@ -1,0 +1,14 @@
+Uncertainty-Aware Agentic AI
+Copyright 2026 Sahab Taali
+
+The original project code and documentation in this distribution are licensed
+under the Apache License, Version 2.0. See LICENSE for the complete terms.
+
+The Snowball English stop-word list at
+packages/agent_core/data/snowball_english_stop.txt is third-party material and
+is not relicensed under Apache-2.0. Its original copyright and redistribution
+conditions are preserved in
+packages/agent_core/data/SNOWBALL_STOPWORDS_LICENSE.txt.
+
+Other third-party dependencies, datasets and model weights remain subject to
+their own terms. See THIRD_PARTY_NOTICES.md.

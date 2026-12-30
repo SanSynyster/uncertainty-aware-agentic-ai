@@ -1,0 +1,68 @@
+[project]
+name = "uncertainty-aware-agentic-investigation"
+version = "0.1.0"
+description = "Evidence-aware investigation framework with explicit retrieval strategies and provenance"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/SanSynyster/uncertainty-aware-agentic-ai"
+Documentation = "https://github.com/SanSynyster/uncertainty-aware-agentic-ai/blob/main/README.md"
+
+[project.scripts]
+uaai = "packages.agent_core.cli:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.11",
+    "mypy>=1.15",
+    "jsonschema>=4.23,<5",
+    "coverage>=7.6,<8",
+]
+audit = ["pandas>=2.2", "pandas-stubs>=2.2"]
+baseline = [
+    "nltk==3.10.4",
+    "pandas>=2.2",
+    "pyarrow>=20",
+    "scikit-learn>=1.7",
+]
+demo = [
+    "streamlit>=1.41,<2",
+]
+
+[tool.setuptools.packages.find]
+include = ["packages*"]
+
+[tool.setuptools.package-data]
+"packages.agent_core" = ["data/*.txt", "retrieval_benchmark_provenance.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+markers = ["local_data: requires explicit genuine local dataset/run paths"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["scripts", "tests", "applications"]
+explicit_package_bases = true
+check_untyped_defs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*", "joblib", "threadpoolctl", "pyarrow.*", "jsonschema.*", "nltk", "nltk.*"]
+ignore_missing_imports = true

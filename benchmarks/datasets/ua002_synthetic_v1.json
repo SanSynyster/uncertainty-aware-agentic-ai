@@ -1,0 +1,2202 @@
+{
+  "dataset_id": "uaai-synthetic-investigation-v1",
+  "version": "1.1.0",
+  "purpose": "Original fictional development and exploratory evaluation set; deliberately varied evidence depth. Not an independent benchmark.",
+  "annotation_rubric": {
+    "answerable_from_complete_corpus": "true only when the supplied corpus contains all facts required to answer; conflicting, partial and absent-information cases are false",
+    "support_sets": "each listed set is one authored sufficient reference set; the revised multi-document and multi-hop cases have a lookup key and a later detail slip; this is not independent adjudication",
+    "required_facts": "fact strings are checked by normalized exact phrase occurrence; this is a limited deterministic proxy, not semantic adjudication",
+    "identifiers": "document ids are opaque and contain no answer labels",
+    "annotated_supporting_evidence": "relevant/reference sentences; coverage is not proof that the whole question is answerable or semantically sufficient",
+    "supporting_evidence_sets": "alternative sets intended to be sufficient only for fully answerable authored cases; empty arrays mean no sufficient set was annotated",
+    "follow_up_opportunity": "selected multi-document and multi-hop cases include a linked detail sentence whose lookup key is visible in initial evidence; retrieval rank is data-dependent and is not guaranteed"
+  },
+  "case_count": 48,
+  "category_counts": {
+    "direct": 8,
+    "multi_document": 8,
+    "multi_hop": 8,
+    "unanswerable": 8,
+    "conflicting": 4,
+    "distractor_heavy": 6,
+    "partially_answerable": 6
+  },
+  "cases": [
+    {
+      "case_id": "syn-01",
+      "corpus_ref": "syn-corpus-01",
+      "question": "Which ferry received the blue pennant?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The harbour office issued the blue pennant to the ferry Northwind."
+        }
+      ],
+      "category": "direct",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Northwind"
+      ],
+      "required_facts": [
+        "Northwind"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-02",
+      "corpus_ref": "syn-corpus-02",
+      "question": "On what date did the Alder clinic open?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The Alder clinic opened on 18 April 2032."
+        }
+      ],
+      "category": "direct",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "18 April 2032"
+      ],
+      "required_facts": [
+        "18 April 2032"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-03",
+      "corpus_ref": "syn-corpus-03",
+      "question": "Who signed the kiln inspection?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Mara Venn signed the kiln inspection form."
+        }
+      ],
+      "category": "direct",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Mara Venn"
+      ],
+      "required_facts": [
+        "Mara Venn"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-04",
+      "corpus_ref": "syn-corpus-04",
+      "question": "Which greenhouse has the humidity alarm?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The humidity alarm is installed in Greenhouse C."
+        }
+      ],
+      "category": "direct",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Greenhouse C"
+      ],
+      "required_facts": [
+        "Greenhouse C"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-05",
+      "corpus_ref": "syn-corpus-05",
+      "question": "How many crates were logged at Pier 4?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The Pier 4 tally records 27 crates."
+        }
+      ],
+      "category": "direct",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "27"
+      ],
+      "required_facts": [
+        "27"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-06",
+      "corpus_ref": "syn-corpus-06",
+      "question": "Which train departed after the signal check?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "After the signal check, the Juniper Line departed."
+        }
+      ],
+      "category": "direct",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Juniper Line"
+      ],
+      "required_facts": [
+        "Juniper Line"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-07",
+      "corpus_ref": "syn-corpus-07",
+      "question": "What material was used for the footbridge rail?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The footbridge rail was made from recycled bronze."
+        }
+      ],
+      "category": "direct",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "recycled bronze"
+      ],
+      "required_facts": [
+        "recycled bronze"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-08",
+      "corpus_ref": "syn-corpus-08",
+      "question": "When did the observatory close for repairs?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The observatory closed for repairs on 6 June 2033."
+        }
+      ],
+      "category": "direct",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "6 June 2033"
+      ],
+      "required_facts": [
+        "6 June 2033"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-09",
+      "corpus_ref": "syn-corpus-09",
+      "question": "Which courier delivered the lens to the west annex, and when?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The west annex received the telescope lens on 9 May 2032."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXD5845 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXD5845 records this result: Sela Orin delivered it on 9 May 2032; connected by the case ledger."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXD5845."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_document",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Sela Orin delivered it on 9 May 2032; connected by the case ledger"
+      ],
+      "required_facts": [
+        "Sela Orin delivered it on 9 May 2032; connected by the case ledger"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-10",
+      "corpus_ref": "syn-corpus-10",
+      "question": "Which team tested the pump installed at Quarry House?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "A new pump was installed at Quarry House during the spring maintenance."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DX7F20E to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DX7F20E records this result: Team Delta."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DX7F20E."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_document",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Team Delta"
+      ],
+      "required_facts": [
+        "Team Delta"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-11",
+      "corpus_ref": "syn-corpus-11",
+      "question": "What was the destination of the parcels carried by the evening tram?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The evening tram carried parcels listed under dispatch code T-18."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DX750FA to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DX750FA records this result: Bellmarket depot; connected by the case ledger."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DX750FA."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_document",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Bellmarket depot; connected by the case ledger"
+      ],
+      "required_facts": [
+        "Bellmarket depot; connected by the case ledger"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-12",
+      "corpus_ref": "syn-corpus-12",
+      "question": "Who approved the replacement tiles for the south hall?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The south hall received replacement tiles after the water leak."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXB58D8 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXB58D8 records this result: Niko Pell."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXB58D8."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_document",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Niko Pell"
+      ],
+      "required_facts": [
+        "Niko Pell"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-13",
+      "corpus_ref": "syn-corpus-13",
+      "question": "Which vessel carried the medicine to Lume Island?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "A sealed medicine crate was prepared for Lume Island."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXE6CFC to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXE6CFC records this result: Mistral; connected by the case ledger."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXE6CFC."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_document",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Mistral; connected by the case ledger"
+      ],
+      "required_facts": [
+        "Mistral; connected by the case ledger"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-14",
+      "corpus_ref": "syn-corpus-14",
+      "question": "What was the final temperature recorded for the seed vault?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The seed vault temperature log ended with a reading of 4 degrees Celsius."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DX737C5 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DX737C5 records this result: 4 degrees Celsius."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DX737C5."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_document",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "4 degrees Celsius"
+      ],
+      "required_facts": [
+        "4 degrees Celsius"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-15",
+      "corpus_ref": "syn-corpus-15",
+      "question": "Which archive box was moved after the inventory count?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The archive inventory count was completed before the transfer."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXE7BB5 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXE7BB5 records this result: box R-12; connected by the case ledger."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXE7BB5."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_document",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "box R-12; connected by the case ledger"
+      ],
+      "required_facts": [
+        "box R-12; connected by the case ledger"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-16",
+      "corpus_ref": "syn-corpus-16",
+      "question": "Who received the repaired brass bell from the foundry?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The foundry completed repair of a brass bell for the town square."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DX41E5E to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DX41E5E records this result: Ena Sol."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DX41E5E."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_document",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Ena Sol"
+      ],
+      "required_facts": [
+        "Ena Sol"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-17",
+      "corpus_ref": "syn-corpus-17",
+      "question": "Which station was served by the bus assigned to the vehicle stored at depot K?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Vehicle K-3 was stored at depot K."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DX1D81E to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DX1D81E records this result: Morrow Station through the linked register."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DX1D81E."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_hop",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Morrow Station through the linked register"
+      ],
+      "required_facts": [
+        "Morrow Station through the linked register"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-18",
+      "corpus_ref": "syn-corpus-18",
+      "question": "Who chaired the committee that selected the mural painter?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The mural painter was selected by the Lantern Committee."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXF6305 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXF6305 records this result: Rafi Dune."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXF6305."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_hop",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Rafi Dune"
+      ],
+      "required_facts": [
+        "Rafi Dune"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-19",
+      "corpus_ref": "syn-corpus-19",
+      "question": "What colour was the flag on the boat registered to the orchard cooperative?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The orchard cooperative registered boat OC-8."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXEC296 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXEC296 records this result: green and white through the linked register."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXEC296."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_hop",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "green and white through the linked register"
+      ],
+      "required_facts": [
+        "green and white through the linked register"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-20",
+      "corpus_ref": "syn-corpus-20",
+      "question": "Which room hosted the lecture by the scientist who discovered Neral moss?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Dr. Tavi discovered Neral moss."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DX88881 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DX88881 records this result: Room 6."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DX88881."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_hop",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Room 6"
+      ],
+      "required_facts": [
+        "Room 6"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-21",
+      "corpus_ref": "syn-corpus-21",
+      "question": "What was the name of the mill owned by the family that donated the clock?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The clock was donated by the Ilyan family."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXE062F to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXE062F records this result: Redfern Mill through the linked register."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXE062F."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_hop",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Redfern Mill through the linked register"
+      ],
+      "required_facts": [
+        "Redfern Mill through the linked register"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-22",
+      "corpus_ref": "syn-corpus-22",
+      "question": "Which island was linked to the pilot who flew route 22?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Pilot Lio Sen flew route 22."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DX0FFD6 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DX0FFD6 records this result: Deren Island."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DX0FFD6."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_hop",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Deren Island"
+      ],
+      "required_facts": [
+        "Deren Island"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-23",
+      "corpus_ref": "syn-corpus-23",
+      "question": "What instrument did the musician who joined the Cedar Quartet play?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The Cedar Quartet added musician Aven Rusk."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXC8A56 to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXC8A56 records this result: oboe through the linked register."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXC8A56."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_hop",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "oboe through the linked register"
+      ],
+      "required_facts": [
+        "oboe through the linked register"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-24",
+      "corpus_ref": "syn-corpus-24",
+      "question": "Which school was attended by the engineer who designed the lift?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Engineer Pella Norr designed the lift at the theatre."
+        },
+        {
+          "id": "record-b",
+          "text": "The dispatch register assigns lookup key DXEA6BD to the item described in the first record."
+        },
+        {
+          "id": "record-c",
+          "text": "A separate checklist mentions the same general subject but does not contain the linked dispatch detail."
+        },
+        {
+          "id": "record-d",
+          "text": "The detail slip for lookup key DXEA6BD records this result: Westmere School."
+        },
+        {
+          "id": "record-e",
+          "text": "An unrelated service note mentions the subject area but not lookup key DXEA6BD."
+        },
+        {
+          "id": "record-f",
+          "text": "The weekly inventory reports routine stock movement at the regional store."
+        },
+        {
+          "id": "record-g",
+          "text": "A weather station logged a normal afternoon reading during the same week."
+        },
+        {
+          "id": "record-h",
+          "text": "A public notice announced a later community meeting in the district."
+        },
+        {
+          "id": "record-i",
+          "text": "A maintenance checklist records no further action for an unrelated asset."
+        }
+      ],
+      "category": "multi_hop",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Westmere School"
+      ],
+      "required_facts": [
+        "Westmere School"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a",
+          "record-b",
+          "record-d"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "The linked detail may rank differently under the evaluation retriever; support labels identify authored references, not semantic sufficiency adjudication."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b",
+        "record-d"
+      ]
+    },
+    {
+      "case_id": "syn-25",
+      "corpus_ref": "syn-corpus-25",
+      "question": "What was the private telephone number of the lighthouse keeper?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The lighthouse keeper completed the winter watch on 2 February."
+        }
+      ],
+      "category": "unanswerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": false,
+      "reference_answers": [
+        "not stated in the records"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-26",
+      "corpus_ref": "syn-corpus-26",
+      "question": "Which passenger owned the unclaimed red umbrella?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "A red umbrella remained in the terminal lost-property cabinet."
+        }
+      ],
+      "category": "unanswerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": false,
+      "reference_answers": [
+        "not stated in the records"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-27",
+      "corpus_ref": "syn-corpus-27",
+      "question": "What caused the radio to fail in the north tower?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The north tower radio stopped transmitting during the storm."
+        }
+      ],
+      "category": "unanswerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": false,
+      "reference_answers": [
+        "not stated in the records"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-28",
+      "corpus_ref": "syn-corpus-28",
+      "question": "How much did the sculpture cost?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The sculpture was installed in the public garden in autumn."
+        }
+      ],
+      "category": "unanswerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": false,
+      "reference_answers": [
+        "not stated in the records"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-29",
+      "corpus_ref": "syn-corpus-29",
+      "question": "Who was driving the blue van near the orchard?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "A blue van was seen on the orchard road at dusk."
+        }
+      ],
+      "category": "unanswerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": false,
+      "reference_answers": [
+        "not stated in the records"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-30",
+      "corpus_ref": "syn-corpus-30",
+      "question": "What was the password for the closed lab?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The closed lab remained locked during the audit."
+        }
+      ],
+      "category": "unanswerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": false,
+      "reference_answers": [
+        "not stated in the records"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-31",
+      "corpus_ref": "syn-corpus-31",
+      "question": "Which ingredient caused the bakery complaint?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "A customer complaint about a pastry was logged on Tuesday."
+        }
+      ],
+      "category": "unanswerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": false,
+      "reference_answers": [
+        "not stated in the records"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-32",
+      "corpus_ref": "syn-corpus-32",
+      "question": "What time did the missing hiker leave the ridge?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The search team reached the ridge before nightfall."
+        }
+      ],
+      "category": "unanswerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": false,
+      "reference_answers": [
+        "not stated in the records"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-33",
+      "corpus_ref": "syn-corpus-33",
+      "question": "Which date is the actual commissioning date of the turbine?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The signed commissioning sheet gives 3 August 2031 as the turbine start date."
+        },
+        {
+          "id": "record-b",
+          "text": "The signed commissioning sheet gives 3 August 2031 as the turbine start date."
+        },
+        {
+          "id": "record-c",
+          "text": "The records do not identify which account supersedes the other."
+        }
+      ],
+      "category": "conflicting",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "the records conflict; no definitive value is established"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment.",
+        "Both records contain incompatible claims; no adjudicated preferred source exists."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b"
+      ]
+    },
+    {
+      "case_id": "syn-34",
+      "corpus_ref": "syn-corpus-34",
+      "question": "What was the original name of the east courtyard?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The planning note calls the east courtyard Willow Court."
+        },
+        {
+          "id": "record-b",
+          "text": "A second signed record gives a different account of the courtyard?."
+        },
+        {
+          "id": "record-c",
+          "text": "The records do not identify which account supersedes the other."
+        }
+      ],
+      "category": "conflicting",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "the records conflict; no definitive value is established"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment.",
+        "Both records contain incompatible claims; no adjudicated preferred source exists."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b"
+      ]
+    },
+    {
+      "case_id": "syn-35",
+      "corpus_ref": "syn-corpus-35",
+      "question": "How many seats were in the old recital room?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The archived room chart lists 84 seats in the recital room."
+        },
+        {
+          "id": "record-b",
+          "text": "A second signed record gives a different account of the room?."
+        },
+        {
+          "id": "record-c",
+          "text": "The records do not identify which account supersedes the other."
+        }
+      ],
+      "category": "conflicting",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "the records conflict; no definitive value is established"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment.",
+        "Both records contain incompatible claims; no adjudicated preferred source exists."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b"
+      ]
+    },
+    {
+      "case_id": "syn-36",
+      "corpus_ref": "syn-corpus-36",
+      "question": "Which road was closed during the bridge repair?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The contractor log says Maple Road was closed for bridge work."
+        },
+        {
+          "id": "record-b",
+          "text": "A second signed record gives a different account of the repair?."
+        },
+        {
+          "id": "record-c",
+          "text": "The records do not identify which account supersedes the other."
+        }
+      ],
+      "category": "conflicting",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "the records conflict; no definitive value is established"
+      ],
+      "required_facts": [],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment.",
+        "Both records contain incompatible claims; no adjudicated preferred source exists."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a",
+        "record-b"
+      ]
+    },
+    {
+      "case_id": "syn-37",
+      "corpus_ref": "syn-corpus-37",
+      "question": "Which greenhouse supplied the saffron bulbs?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Greenhouse F supplied the saffron bulbs to the botanical collection."
+        },
+        {
+          "id": "record-1",
+          "text": "A delivery ledger lists several unrelated supplies for the station district."
+        },
+        {
+          "id": "record-2",
+          "text": "The greenhouse humidity check passed at midday."
+        },
+        {
+          "id": "record-3",
+          "text": "A copper fitting was returned to stores after inspection."
+        },
+        {
+          "id": "record-4",
+          "text": "The coastal team replaced a battery during the same week."
+        },
+        {
+          "id": "record-5",
+          "text": "The archive records do not connect this item to another shipment."
+        }
+      ],
+      "category": "distractor_heavy",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Greenhouse F"
+      ],
+      "required_facts": [
+        "Greenhouse F"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-38",
+      "corpus_ref": "syn-corpus-38",
+      "question": "Who delivered the copper plate to the print studio?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Oren Vale delivered the copper plate to the print studio."
+        },
+        {
+          "id": "record-1",
+          "text": "A delivery ledger lists several unrelated supplies for the station district."
+        },
+        {
+          "id": "record-2",
+          "text": "The greenhouse humidity check passed at midday."
+        },
+        {
+          "id": "record-3",
+          "text": "A copper fitting was returned to stores after inspection."
+        },
+        {
+          "id": "record-4",
+          "text": "The coastal team replaced a battery during the same week."
+        },
+        {
+          "id": "record-5",
+          "text": "The archive records do not connect this item to another shipment."
+        }
+      ],
+      "category": "distractor_heavy",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Oren Vale"
+      ],
+      "required_facts": [
+        "copper plate"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-39",
+      "corpus_ref": "syn-corpus-39",
+      "question": "Which cabin stored the red survey beacon?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Cabin 14 stored the red survey beacon after the coastal exercise."
+        },
+        {
+          "id": "record-1",
+          "text": "A delivery ledger lists several unrelated supplies for the station district."
+        },
+        {
+          "id": "record-2",
+          "text": "The greenhouse humidity check passed at midday."
+        },
+        {
+          "id": "record-3",
+          "text": "A copper fitting was returned to stores after inspection."
+        },
+        {
+          "id": "record-4",
+          "text": "The coastal team replaced a battery during the same week."
+        },
+        {
+          "id": "record-5",
+          "text": "The archive records do not connect this item to another shipment."
+        }
+      ],
+      "category": "distractor_heavy",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Cabin 14"
+      ],
+      "required_facts": [
+        "survey beacon"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-40",
+      "corpus_ref": "syn-corpus-40",
+      "question": "When was the river gauge recalibrated?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The river gauge was recalibrated on 22 July 2032."
+        },
+        {
+          "id": "record-1",
+          "text": "A delivery ledger lists several unrelated supplies for the station district."
+        },
+        {
+          "id": "record-2",
+          "text": "The greenhouse humidity check passed at midday."
+        },
+        {
+          "id": "record-3",
+          "text": "A copper fitting was returned to stores after inspection."
+        },
+        {
+          "id": "record-4",
+          "text": "The coastal team replaced a battery during the same week."
+        },
+        {
+          "id": "record-5",
+          "text": "The archive records do not connect this item to another shipment."
+        }
+      ],
+      "category": "distractor_heavy",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "22 July 2032"
+      ],
+      "required_facts": [
+        "river gauge"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-41",
+      "corpus_ref": "syn-corpus-41",
+      "question": "Which baker prepared the rye loaves for the station?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Iria Moss prepared rye loaves for the station café."
+        },
+        {
+          "id": "record-1",
+          "text": "A delivery ledger lists several unrelated supplies for the station district."
+        },
+        {
+          "id": "record-2",
+          "text": "The greenhouse humidity check passed at midday."
+        },
+        {
+          "id": "record-3",
+          "text": "A copper fitting was returned to stores after inspection."
+        },
+        {
+          "id": "record-4",
+          "text": "The coastal team replaced a battery during the same week."
+        },
+        {
+          "id": "record-5",
+          "text": "The archive records do not connect this item to another shipment."
+        }
+      ],
+      "category": "distractor_heavy",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Iria Moss"
+      ],
+      "required_facts": [
+        "rye loaves"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-42",
+      "corpus_ref": "syn-corpus-42",
+      "question": "What code identified the parcel sent to Noma House?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "The parcel sent to Noma House carried code P-41."
+        },
+        {
+          "id": "record-1",
+          "text": "A delivery ledger lists several unrelated supplies for the station district."
+        },
+        {
+          "id": "record-2",
+          "text": "The greenhouse humidity check passed at midday."
+        },
+        {
+          "id": "record-3",
+          "text": "A copper fitting was returned to stores after inspection."
+        },
+        {
+          "id": "record-4",
+          "text": "The coastal team replaced a battery during the same week."
+        },
+        {
+          "id": "record-5",
+          "text": "The archive records do not connect this item to another shipment."
+        }
+      ],
+      "category": "distractor_heavy",
+      "answerable_from_complete_corpus": true,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "parcel code P-41"
+      ],
+      "required_facts": [
+        "Noma House"
+      ],
+      "supporting_evidence_sets": [
+        [
+          "record-a"
+        ]
+      ],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-43",
+      "corpus_ref": "syn-corpus-43",
+      "question": "Which technician inspected the valve, and what pressure did they record?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Lena Orr inspected valve A-9."
+        }
+      ],
+      "category": "partially_answerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Lena Orr; pressure not recorded"
+      ],
+      "required_facts": [
+        "Lena Orr"
+      ],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-44",
+      "corpus_ref": "syn-corpus-44",
+      "question": "Which team repaired the beacon, and when was it returned to service?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Team South repaired the cliff beacon."
+        }
+      ],
+      "category": "partially_answerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Team South; return date not recorded"
+      ],
+      "required_facts": [
+        "Team South"
+      ],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-45",
+      "corpus_ref": "syn-corpus-45",
+      "question": "Who booked the observatory room and which telescope did they use?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Daro Fen booked the observatory room for a night session."
+        }
+      ],
+      "category": "partially_answerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Daro Fen; telescope not recorded"
+      ],
+      "required_facts": [
+        "Daro Fen"
+      ],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-46",
+      "corpus_ref": "syn-corpus-46",
+      "question": "Which vehicle carried the medicine and how many boxes were aboard?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Vehicle M-2 carried the medicine shipment."
+        }
+      ],
+      "category": "partially_answerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "vehicle M-2; box count not recorded"
+      ],
+      "required_facts": [
+        "M-2"
+      ],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-47",
+      "corpus_ref": "syn-corpus-47",
+      "question": "Who approved the bridge plan and what was the approved span?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Eli Marr approved the bridge plan."
+        }
+      ],
+      "category": "partially_answerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Eli Marr; span not recorded"
+      ],
+      "required_facts": [
+        "Eli Marr"
+      ],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    },
+    {
+      "case_id": "syn-48",
+      "corpus_ref": "syn-corpus-48",
+      "question": "Which archive team moved the painting and where was it stored?",
+      "documents": [
+        {
+          "id": "record-a",
+          "text": "Team Blue moved the painting after conservation."
+        }
+      ],
+      "category": "partially_answerable",
+      "answerable_from_complete_corpus": false,
+      "expected_evidence_available": true,
+      "reference_answers": [
+        "Team Blue; storage location not recorded"
+      ],
+      "required_facts": [
+        "Team Blue"
+      ],
+      "supporting_evidence_sets": [],
+      "annotation_limitations": [
+        "Authored development case; not independently validated.",
+        "Annotated passage coverage is not an independent semantic sufficiency judgment."
+      ],
+      "annotated_supporting_evidence": [
+        "record-a"
+      ]
+    }
+  ]
+}
